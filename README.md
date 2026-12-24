@@ -1,6 +1,6 @@
 # Social Media Popup Free
 
-[![Build Status](https://travis-ci.org/gruz0/social-media-popup-free.svg?branch=master)](https://travis-ci.org/gruz0/social-media-popup-free)
+> **This plugin is discontinued.** I no longer update or support it, and it was last tested with WordPress 4.5. The code stays here under the GPL2 license.
 
 Plugin creates the popup window with most popular social media widgets
 
@@ -19,3 +19,6 @@ This section describes how to install the plugin and get it working.
 2. Extract files from the archive
 3. Activate the plugin through the 'Plugins' menu in WordPress
 
+## Author
+
+Alex Kadyrov ([alexkadyrov.com](https://alexkadyrov.com))

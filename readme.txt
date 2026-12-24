@@ -1,7 +1,6 @@
 === Social Media Popup ===
 Contributors: gruz0
 Tags: social plugins, social media, socials, popup, facebook, widget, vk, vkontakte, odnoklassniki, twitter, google plus, pinterest
-Donate link: http://gruz0.ru/social-community-popup/
 Requires at least: 3.9
 Tested up to: 4.5.1
 Stable tag: trunk
@@ -11,6 +10,9 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Plugin creates the popup window with most popular social media widgets
 
 == Description ==
+
+**This plugin is discontinued.** It is no longer updated or supported.
+
 Plugin creates popup window with most popular social media widget.
 
 Available widgets:
